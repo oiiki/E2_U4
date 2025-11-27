@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+
+header {
+    background-color: #422b68;
+    background-size: cover;
+    background-position: center;
+    color: rgb(204, 199, 230);
+    text-align: center;
+    padding: 25px;
+    width: 100%;
+}
+
+header h1 {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background: url('descarga.jpg') no-repeat center center/cover;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    color: #fff;
+}
+
+
+.container {
+    margin-top: 25px;
+    background: rgba(30, 30, 60, 0.45);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 18px;
+    width: 100%;
+    max-width: 400px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.4);
+    border: 1px solid rgba(180, 160, 255, 0.25);
+}
+
+.container::before {
+    content: "";
+    display: block;
+    height: 180px;
+    background: url('descarga2.jpg') no-repeat center/cover;
+}
+
+
+h2 {
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-top: -10px;
+    color: #ffffff;
+    margin: 20px 0 10px 0; 
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+
+input {
+    width: 85%;
+    margin: 10px 0;
+    padding: 12px 14px;
+    border: 1px solid #c3b4ff;
+    background: #f7f4ff;
+    border-radius: 20px;
+    font-size: 15px;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+input::placeholder {
+    color: #666;
+}
+
+input:focus {
+    border-color: #a27bff;
+    box-shadow: 0 0 6px rgba(160, 100, 255, 0.4);
+    outline: none;
+}
+
+button {
+    background: linear-gradient(90deg, #a56eff, #c19aff);
+    color: white;
+    border: none;
+    margin-top: 16px;
+    padding: 12px;
+    width: 85%;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    background: linear-gradient(90deg, #915eff, #b788ff);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+p, a {
+    color: #7b2ef5;
+    font-size: 0.9rem;
+    margin-top: 12px;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
